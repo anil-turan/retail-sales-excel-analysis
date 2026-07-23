@@ -1,0 +1,16 @@
+product_id,product_name,category,list_price
+P001,Wireless Mouse,Electronics,14.99
+P002,USB-C Charging Cable,Electronics,8.5
+P003,Bluetooth Speaker,Electronics,34.99
+P004,Desk Lamp,Home & Garden,22.0
+P005,Ceramic Mug Set,Home & Garden,15.5
+P006,Throw Blanket,Home & Garden,28.99
+P007,Running Shoes,Sports & Outdoors,64.99
+P008,Yoga Mat,Sports & Outdoors,19.99
+P009,Water Bottle 1L,Sports & Outdoors,11.0
+P010,Notebook A5,Stationery,3.5
+P011,Fountain Pen,Stationery,12.99
+P012,Desk Organiser,Stationery,9.99
+P013,Wool Jumper,Clothing,39.99
+P014,Cotton T-Shirt,Clothing,16.0
+P015,Rain Jacket,Clothing,54.99
