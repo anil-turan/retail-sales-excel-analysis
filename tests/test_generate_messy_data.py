@@ -1,10 +1,9 @@
 """Tests for the synthetic messy-data generator.
 
-Checks the things that matter for a data-cleaning portfolio piece: the
-generator is deterministic (reproducible builds), and every messiness
-pattern documented in the module docstring is actually present at
-roughly the documented rate — so the workbook's formulas are being
-exercised against real, not accidental, messiness.
+Checks that the generator is deterministic (reproducible builds), and
+that every messiness pattern documented in the module docstring is
+actually present at roughly the documented rate — so the workbook's
+formulas are being exercised against real, not accidental, messiness.
 """
 
 from __future__ import annotations

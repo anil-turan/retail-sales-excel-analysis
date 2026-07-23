@@ -38,10 +38,12 @@ VBA (3 macros)
 
 ## Why this project
 
-1. **Excel is still the tool UK Data Analyst postings ask for most
-   often**, alongside SQL — this portfolio's other DA-track repos (SQL
-   analytics, funnel/cohort, dashboard-in-Streamlit) don't demonstrate
-   spreadsheet-native cleaning, and this fills that gap specifically.
+1. **This is the only spreadsheet-native project in this set.** The
+   sibling DA-track repos (SQL analytics, funnel/cohort,
+   dashboard-in-Streamlit) all move data into Python or SQL before
+   analysing it; this one keeps the cleaning logic inside the workbook
+   itself — real Excel formulas doing the work, not Python precomputing
+   values for display.
 2. **The cleaning logic lives in the workbook, not in Python.** The
    `Cleaned_Data` sheet's 11 formula columns are real Excel formulas
    referencing `Raw_Data`/`Lookup_Products`/`Lookup_Branches` row by
